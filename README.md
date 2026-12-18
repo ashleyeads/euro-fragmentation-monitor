@@ -1,2 +1,53 @@
 # euro-fragmentation-monitor
+
 Monitoring euro area sovereign spreads: whether fundamentals justify them, and what they imply for each country's debt sustainability
+
+! [10-year spreads vs Germany](charts/spreads.png)
+
+## Why this matters
+
+When a euro area country's borrowing costs rise relative to Germany's, there are two very different possible explanations. 
+Either investors are pricing genuine risk in the country's public finances, 
+or the spread reflects fragmentation, meaning it has moved beyond what the country's fundamentals can justify.
+
+The distinction matters for investors, but also for the European Central Bank (ECB). 
+In 2022, the ECB introduced the Transmission Protection Instrument (TPI), which allows it to buy a country's government bonds to bring its borrowing costs down. 
+However, it may only do so when the rise in spreads is not
+justified by that country's fundamentals.
+
+This project builds a public, regularly updated monitor that aims to make this distinction measurable.
+
+## First finding
+
+For most of the euro's history, France borrowed at rates close to Germany's. That has changed.
+In November 2026, France's 10-year spread over Germany reached 151.7 bp, more than double its February level (65.6 bp) and, notably, above Italy's (120.4 bp). 
+Meanwhile, the former crisis countries Spain (59.5 bp), Portugal (44.6 bp) and Greece (89.7 bp) now borrow more cheaply than both.
+
+Whether France's repricing is justified by its fiscal position is the question Phase 3 will address.
+
+## Data
+
+- **10-year government bond yields:** ECB long-term interest rate statistics, monthly
+- **Countries:** Italy, France, Spain, Portugal, Greece, with Germany as the benchmark
+- **Sample:** January 2001 onwards (Greece joined the euro in 2001; earlier spreads include currency risk)
+- **Known gap:** Greece has no value for July 2015 (bank closure and capital controls)
+
+*Source: ECB statistics.*
+
+## Roadmap
+
+- [x] **Phase 1 - Spreads:** 10-year yields and spreads vs Germany for 5 countries
+- [ ] **Phase 2 - Fundamentals:** debt, deficit, growth and market stress data
+- [ ] **Phase 3 - Fragmentation model:** fair-value spread and unexplained spread per country
+- [ ] **Phase 4 - Breaking point:** what market rates imply for each country's required primary surplus
+- [ ] **Phase 5 - Release:** website, reserach note and public dataset
+
+## How to run
+
+Requires Python with pandas and matplotlib. Then run:
+
+    python get_spreads.py
+
+## About
+
+Built by Ashley Eads, BSc Business Administration student at Frankfurt School of Finance & Managemnet.

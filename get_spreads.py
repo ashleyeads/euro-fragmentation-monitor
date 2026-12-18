@@ -25,4 +25,5 @@ yields.to_csv("data/spreads.csv")
 print(yields.tail(12))
 
 yields.filter(like="spread_").plot(title="10-year spreads vs Germany (bp)")
+plt.savefig("charts/spreads.png", dpi=150, bbox_inches="tight")
 plt.show( )
