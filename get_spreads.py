@@ -17,7 +17,7 @@ for c in countries:
     yields = yields.join(get_10y_yield(c))
 
 for c in countries:
-    yields[f"spread_{c}"] = (yields[c] - yields["DE"]) * 100   
+    yields[f"spread_{c}"] = ((yields[c] - yields["DE"]) * 100).round(1)   
 
 yields = yields.loc["2001-01":] 
 yields.to_csv("data/spreads.csv")
