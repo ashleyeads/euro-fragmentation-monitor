@@ -1,8 +1,8 @@
-# euro-fragmentation-monitor
+# Euro Fragmentation Monitor#
 
-Monitoring euro area sovereign spreads: whether fundamentals justify them, and what they imply for each country's debt sustainability
+Monitoring euro area sovereign spreads: whether fundamentals justify them, and what they imply for each country's debt sustainability.
 
-! [10-year spreads vs Germany](charts/spreads.png)
+![10-year spreads vs Germany](charts/spreads.png)
 
 ## Why this matters
 
