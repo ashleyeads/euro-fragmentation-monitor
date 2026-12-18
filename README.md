@@ -31,6 +31,7 @@ Whether France's repricing is justified by its fiscal position is the question P
 - **Countries:** Italy, France, Spain, Portugal, Greece, with Germany as the benchmark
 - **Sample:** January 2001 onwards (Greece joined the euro in 2001; earlier spreads include currency risk)
 - **Known gap:** Greece has no value for July 2015 (bank closure and capital controls)
+- **Benchmark:** Germany, because it has the largest and safest bond market in the euro area. Note that a spread can also widen when German yields fall, for example when investors rush into German bonds during a crisis, even if the other country's yield is unchanged.
 
 *Source: ECB statistics.*
 
@@ -40,7 +41,7 @@ Whether France's repricing is justified by its fiscal position is the question P
 - [ ] **Phase 2 - Fundamentals:** debt, deficit, growth and market stress data
 - [ ] **Phase 3 - Fragmentation model:** fair-value spread and unexplained spread per country
 - [ ] **Phase 4 - Breaking point:** what market rates imply for each country's required primary surplus
-- [ ] **Phase 5 - Release:** website, reserach note and public dataset
+- [ ] **Phase 5 - Release:** website, research note and public dataset
 
 ## How to run
 
@@ -50,4 +51,4 @@ Requires Python with pandas and matplotlib. Then run:
 
 ## About
 
-Built by Ashley Eads, BSc Business Administration student at Frankfurt School of Finance & Managemnet.
+Built by Ashley Eads, BSc Business Administration student at Frankfurt School of Finance & Management.
