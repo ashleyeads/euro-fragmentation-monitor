@@ -11,12 +11,14 @@ def get_10y_yield(country):
     return data.set_index("month")
 
 italy = get_10y_yield("IT")
-germany = get_10y_yield("DE")
+germany = get_10y_yield("DE") 
+france = get_10y_yield("FR")
 
-yields = italy.join(germany)
-yields["spread_bp"] = (yields["IT"] - yields["DE"]) * 100
+yields = italy.join(germany).join(france)
+yields["spread_it_bp"] = (yields["IT"] - yields["DE"]) * 100
+yields["spread_fr_bp"] = (yields["FR"] - yields["DE"]) * 100
 
 print(yields.tail(12))
 
-yields["spread_bp"].plot(title="Italy vs Germany: 10-year spread (bp)")
+yields[["spread_it_bp", "spread_fr_bp"]].plot(title="Italy and France vs Germany: 10-year spread (bp)")
 plt.show( )
