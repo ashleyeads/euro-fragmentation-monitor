@@ -32,6 +32,8 @@ Whether France's repricing is justified by its fiscal position is the question P
 - **Sample:** January 2001 onwards (Greece joined the euro in 2001; earlier spreads include currency risk)
 - **Known gap:** Greece has no value for July 2015 (bank closure and capital controls)
 - **Benchmark:** Germany, because it has the largest and safest bond market in the euro area. Note that a spread can also widen when German yields fall, for example when investors rush into German bonds during a crisis, even if the other country's yield is unchanged.
+- **Debt and budget balance:** Eurostat government finance statistics, annual, lagged by one year to avoid look-ahead bias
+- **Market stress:** ECB Composite Indicator of Systemic stress (CISS), monthly average of daily values
 
 *Source: ECB statistics.*
 
