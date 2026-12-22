@@ -40,7 +40,7 @@ Whether France's repricing is justified by its fiscal position is the question P
 ## Roadmap
 
 - [x] **Phase 1 - Spreads:** 10-year yields and spreads vs Germany for 5 countries
-- [ ] **Phase 2 - Fundamentals:** debt, deficit, growth and market stress data
+- [x] **Phase 2 - Fundamentals:** debt, deficit, growth and market stress data
 - [ ] **Phase 3 - Fragmentation model:** fair-value spread and unexplained spread per country
 - [ ] **Phase 4 - Breaking point:** what market rates imply for each country's required primary surplus
 - [ ] **Phase 5 - Release:** website, research note and public dataset
