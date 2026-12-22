@@ -22,3 +22,24 @@ print()
 print(latest[["country", "spread", "fair_value", "unexplained"]])
 
 panel.to_csv("data/results.csv", index=False)
+
+recent = panel[panel["month"] >= "2014-01"].copy()
+
+model2 = smf.ols("spread ~ balance + debt + growth + stress + C(country)", data=recent).fit()
+
+print()
+print("=== Improved model: 2014 onwards, country fixed effects ===")
+print("R-squared:", round(model2.rsquared, 3))
+print()
+print(model2.params.round(2))
+print()
+print(model2.tvalues.round(1))
+
+recent["fair_value"] = model2.fittedvalues.round(1)
+recent["unexplained"] = model2.resid.round(1)
+
+latest2 = recent[recent["month"] == recent["month"].max()]
+print()
+print(latest2[["country", "spread", "fair_value", "unexplained"]])
+
+recent.to_csv("data/results_improved.csv", index=False)
