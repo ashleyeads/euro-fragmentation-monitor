@@ -14,5 +14,14 @@ spreads["data_year"] = spreads["month"].str[:4].astype(int) - 1
 panel = spreads.merge(fund, left_on=["country", "data_year"], right_on=["country", "year"], how="left")
 panel = panel.drop(columns="year")
 
+ciss = pd.read_csv("https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata")
+ciss = ciss[["TIME_PERIOD", "OBS_VALUE"]]
+ciss.columns = ["date", "stress"]
+ciss["month"] = ciss["date"].str[:7]
+ciss = ciss.groupby("month")["stress"].mean().round(3).reset_index()
+
+panel = panel.merge(ciss, on="month", how="left")
+
 panel.to_csv("data/panel.csv", index=False)
 print(panel[panel["country"] == "FR"].tail(12))
+print(panel.isna().sum())
