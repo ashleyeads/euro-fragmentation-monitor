@@ -23,7 +23,7 @@ print(latest[["country", "spread", "fair_value", "unexplained"]])
 
 panel.to_csv("data/results.csv", index=False)
 
-recent = panel[panel["month"] >= "2014-01"].copy()
+recent = panel[(panel["month"] >= "2014-01") & (panel["country"] != "GR")].copy()
 
 model2 = smf.ols("spread ~ balance + debt + growth + stress + C(country)", data=recent).fit()
 
