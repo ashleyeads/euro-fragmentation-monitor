@@ -52,8 +52,8 @@ The model shows that France's spread widened far beyond what fundamentals explai
 
 - [x] **Phase 1 - Spreads:** 10-year yields and spreads vs Germany for 5 countries
 - [x] **Phase 2 - Fundamentals:** debt, deficit, growth and market stress data
-- [ ] **Phase 3 - Fragmentation model:** fair-value spread and unexplained spread per country
-- [ ] **Phase 4 - Breaking point:** what market rates imply for each country's required primary surplus
+- [x] **Phase 3 - Fragmentation model:** fair-value spread and unexplained spread per country
+- [x] **Phase 4 - Breaking point:** what market rates imply for each country's required primary surplus
 - [ ] **Phase 5 - Release:** website, research note and public dataset
 
 ## How to run
