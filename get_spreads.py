@@ -10,7 +10,7 @@ def get_10y_yield(country):
     data.columns = ["month", country]
     return data.set_index("month")
 
-countries = ["IT", "FR", "ES", "PT", "GR"]
+countries = ["IT", "FR", "ES", "PT", "GR", "BE", "AT", "NL", "FI"]
 
 yields = get_10y_yield("DE")
 for c in countries:

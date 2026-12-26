@@ -1,6 +1,6 @@
 import eurostat
 
-countries = ["DE", "IT", "FR", "ES", "PT", "EL"]
+countries = ["DE", "IT", "FR", "ES", "PT", "EL", "BE", "AT", "NL", "FI"]
 
 data = eurostat.get_data_df(
     "gov_10dd_edpt1",
