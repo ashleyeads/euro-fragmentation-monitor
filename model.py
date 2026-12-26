@@ -25,7 +25,9 @@ panel.to_csv("data/results.csv", index=False)
 
 recent = panel[(panel["month"] >= "2014-01") & (panel["country"] != "GR")].copy()
 
-model2 = smf.ols("spread ~ balance + debt + growth + stress + C(country)", data=recent).fit()
+recent["cluster"] = recent["country"] + recent["data_year"].astype(str)
+
+model2 = smf.ols("spread ~ balance + debt + growth + stress + ecb_rate + C(country)", data=recent).fit(cov_type="cluster", cov_kwds={"groups": recent["cluster"]})
 
 print()
 print("=== Improved model: 2014 onwards, country fixed effects ===")

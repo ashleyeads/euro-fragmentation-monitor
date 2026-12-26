@@ -22,6 +22,18 @@ ciss = ciss.groupby("month")["stress"].mean().round(3).reset_index()
 
 panel = panel.merge(ciss, on="month", how="left")
 
+rate = pd.read_csv("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata")
+rate = rate[["TIME_PERIOD", "OBS_VALUE"]]
+rate.columns = ["date", "ecb_rate"]
+rate["month"] = rate["date"].str[:7]
+rate = rate.groupby("month")["ecb_rate"].last()
+
+months = sorted(set(rate.index) | set(panel["month"]))
+rate = rate.reindex(months).ffill()
+rate = rate.rename_axis("month").reset_index()
+
+panel = panel.merge(rate, on="month", how="left")
+
 panel.to_csv("data/panel.csv", index=False)
 print(panel[panel["country"] == "FR"].tail(12))
 print(panel.isna().sum())
