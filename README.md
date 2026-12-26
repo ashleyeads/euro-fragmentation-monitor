@@ -28,7 +28,7 @@ Whether France's repricing is justified by its fiscal position is the question P
 ## Data
 
 - **10-year government bond yields:** ECB long-term interest rate statistics, monthly
-- **Countries:** Italy, France, Spain, Portugal, Greece, with Germany as the benchmark
+- **Countries:** - **Countries:** Italy, France, Spain, Portugal, Greece, Belgium, Austria, Netherlands and Finland, with Germany as the benchmark. Ireland is excluded because multinational activity distorts its GDP figures.
 - **Sample:** January 2001 onwards (Greece joined the euro in 2001; earlier spreads include currency risk)
 - **Known gap:** Greece has no value for July 2015 (bank closure and capital controls)
 - **Benchmark:** Germany, because it has the largest and safest bond market in the euro area. Note that a spread can also widen when German yields fall, for example when investors rush into German bonds during a crisis, even if the other country's yield is unchanged.
@@ -36,6 +36,12 @@ Whether France's repricing is justified by its fiscal position is the question P
 - **Market stress:** ECB Composite Indicator of Systemic stress (CISS), monthly average of daily values
 
 *Source: ECB statistics.*
+
+## Model (work in progress)
+
+A panel regression explains each country's spread with its budget balance, debt, GDP growth (all lagged by one year) and euro area financial stress (ECB CISS), with country fixed effects, estimated from 2014 onwards. Greece is excluded from the estimation because much of its debt is held by official creditors on concessional terms.
+
+Preliminary result (November 2026): France's spread is about 70–90 bp above what its fundamentals explain, a result that holds across several model versions. Belgium also shows a sizeable positive gap (about 50 bp). These estimates are preliminary; known limitations include annual fundamentals, a short sample and no measure of political risk.
 
 ## Roadmap
 
