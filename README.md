@@ -42,6 +42,10 @@ Whether France's repricing is justified by its fiscal position is the question P
 A panel regression explains each country's spread with its budget balance, debt, GDP growth (all lagged by one year) and euro area financial stress (ECB CISS), with country fixed effects, estimated from 2014 onwards. Greece is excluded from the estimation because much of its debt is held by official creditors on concessional terms.
 
 Preliminary result (November 2026): France's spread is about 70–90 bp above what its fundamentals explain, a result that holds across several model versions. Belgium also shows a sizeable positive gap (about 50 bp). These estimates are preliminary; known limitations include annual fundamentals, a short sample and no measure of political risk.
+![Spread not explained by fundamentals](charts/unexplained.png)
+The chart shows how far each countrie's spread has moved from the level  its fundamentals would predict. Valueas above zero mean a country pays more than it's fiscal position justifies. Values below zero mean it pays less. 
+Although the model contains no political information, it flags Italy's 2018-2019 budget dispute with the European Commision as a period of large unexplained spreads, reaching around 150 bp. This suggests the model captures genuine episodes of market stress rather than noise.
+France and Belgium stayed within roughly ± 30 bp of fair value for almost twelve years. In autumn 2026, their gaps widened to about 86bp and 53 bp respectively, the largest in their own history since 2014 and comparable in size to Italy's 2018 episode.
 
 ## Roadmap
 
