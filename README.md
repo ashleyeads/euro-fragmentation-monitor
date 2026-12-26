@@ -45,7 +45,8 @@ Preliminary result (November 2026): France's spread is about 70–90 bp above wh
 ![Spread not explained by fundamentals](charts/unexplained.png)
 The chart shows how far each countrie's spread has moved from the level  its fundamentals would predict. Valueas above zero mean a country pays more than it's fiscal position justifies. Values below zero mean it pays less. 
 Although the model contains no political information, it flags Italy's 2018-2019 budget dispute with the European Commision as a period of large unexplained spreads, reaching around 150 bp. This suggests the model captures genuine episodes of market stress rather than noise.
-France and Belgium stayed within roughly ± 30 bp of fair value for almost twelve years. In autumn 2026, their gaps widened to about 86bp and 53 bp respectively, the largest in their own history since 2014 and comparable in size to Italy's 2018 episode.
+France and Belgium stayed within roughly ± 30 bp of fair value for almost twelve years. In autumn 2026, their gaps widened to about 86bp and 53 bp respectively, the largest in their own history since 2014. France's gap is about half the size of Italy's 2018 peak, but it opened much faster.
+The model shows that France's spread widened far beyond what fundamentals explain. Market commentary attributes this to political uncertainty, the absence of a credible consolidation plan ([Bank of Singapore](https://www.bankofsingapore.com/research/oats-on-the-edge.html)), and the ECB's signal that the TPI will not be used ([Continuum Economics](https://continuumeconomics.com/a/0db0c659/ecb-wont-come-to-frances-rescue)).
 
 ## Roadmap
 
