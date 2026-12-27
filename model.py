@@ -2,13 +2,13 @@ import pandas as pd
 import statsmodels.formula.api as smf
 
 panel = pd.read_csv("data/panel.csv")
-panel = panel.dropna()
+panel = panel.dropna(subset=["spread", "balance", "debt", "growth", "stress", "ecb_rate"])
 
 model = smf.ols("spread ~ balance + debt + growth + stress", data=panel).fit()
 
 print("R-squared:", round(model.rsquared, 3))
 print()
-print("coeffcients:")
+print("coefficients:")
 print(model.params.round(2))
 print()
 print("t-statistics:")
