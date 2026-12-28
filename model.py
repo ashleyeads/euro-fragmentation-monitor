@@ -45,3 +45,18 @@ print()
 print(latest2[["country", "spread", "fair_value", "unexplained"]])
 
 recent.to_csv("data/results_improved.csv", index=False)
+
+# Out-of-sample test: estimate only up to December 2025, then predict 2026
+train = recent[recent["month"] <= "2025-12"]
+model3 = smf.ols("spread ~ balance + debt + growth + stress + ecb_rate + C(country)", data=train).fit(cov_type="cluster", cov_kwds={"groups": train["cluster"]})
+
+test = recent[recent["month"] >= "2026-01"].copy()
+test["fair_value_oos"] = model3.predict(test).round(1)
+test["unexplained_oos"] = (test["spread"] - test["fair_value_oos"]).round(1)
+
+latest3 = test[test["month"] == test["month"].max()]
+print()
+print("=== Out-of-sample: estimated to Dec 2025, predicting 2026 ===")
+print(latest3[["country", "spread", "fair_value_oos", "unexplained_oos"]])
+
+test.to_csv("data/results_out_of_sample.csv", index=False)
