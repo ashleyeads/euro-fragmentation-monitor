@@ -2,12 +2,16 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 results = pd.read_csv("data/results_improved.csv")
+# Chart 1: unexplained spread over time for France, Belgium and Italy
 chart = results.pivot(index="month", columns="country", values="unexplained")
+chart = chart.rename(columns={"FR": "France", "BE": "Belgium", "IT": "Italy"})
 
-ax = chart[["FR", "BE", "IT"]].plot(figsize=(10, 5), title="Spread not explained by fundamentals (bp)")
+ax = chart[["France", "Belgium", "Italy"]].plot(figsize=(10, 5), title="Spread not explained by fundamentals (bp)")
 ax.axhline(0, color="black", linewidth=0.8)
 ax.set_xlabel("")
 ax.set_ylabel("basis points")
+ax.legend(frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
 
 plt.savefig("charts/unexplained.png", dpi=150, bbox_inches="tight")
 plt.show()
@@ -66,3 +70,6 @@ ax.legend(frameon=False, loc="upper right")
 
 plt.savefig("charts/breaking_point.png", dpi=150, bbox_inches="tight")
 plt.show()
+
+r = pd.read_csv("data/results_improved.csv")
+print(r[r["country"].isin(["FR", "BE", "IT"])].pivot(index="month", columns="country", values="unexplained").tail(12))
